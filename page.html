@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+        <title>Sign In - FLAWYOU</title>
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-gift"></i>
+                    <div class="logo-text">FLAW<span>YOU</span></div>
+                </a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#products">Products</a></li>
+                        <li><a href="#">Location</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-buttons">
+                    <a href="page.html" class="btn btn-sec">Sign In</a>
+                    <a href="#" class="btn btn-pri">Online Order</a>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="signin-section">
+                <div class="signin-card">
+                    <h2 class="signin-title">Welcome Back</h2>
+                    <p class="signin-subtitle">Sign in to your FLAWYOU account</p>
+
+                    <div class="signin-form">
+                        <div class="form-group">
+                            <label><i class="fa-regular fa-envelope"></i> Email</label>
+                            <input type="email" placeholder="email@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fa-solid fa-lock"></i> Password</label>
+                            <input type="password" placeholder="Enter your password" required>
+                        </div>
+                        <button class="btn btn-pri signin-btn" onclick="window.location.href='index.html'">Sign In</button>
+                        <p class="signin-footer">Don't have an account? <a href="#">Register here</a></p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
