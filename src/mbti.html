@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rekomendasi Bunga by MBTI — FLAWYOU</title>
+  <link rel="icon" type="image/png" href="../Assets/image/logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../Assets/css/mbti.css">
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header>
+  <div class="hdr">
+    <a href="index.html" class="logo">FLAW<span>YOU</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#flowers">Bunga</a></li>
+        <li><a href="mbti.html" class="active">Find Yours</a></li>
+        <li><a href="florist.html">Florist</a></li>
+      </ul>
+    </nav>
+    <div class="nav-btns">
+      <a href="page.html" class="btn btn-sec">Sign In</a>
+      <a href="register.html" class="btn btn-pri">
+        <i class="fa-solid fa-seedling"></i> Daftar
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ── PAGE HERO ── -->
+<section class="page-hero">
+  <div class="wrap">
+    <div class="page-eyebrow">Personality × Flowers</div>
+    <h1 class="page-title">
+      Bunga yang <em>Mencerminkan</em><br>Kepribadianmu
+    </h1>
+    <p class="page-desc">
+      Masukkan tipe MBTI-mu dan kami akan merekomendasikan bunga
+      yang paling cocok dengan cara kamu melihat dunia.
+    </p>
+    <p class="page-note">
+      Belum tahu MBTI-mu?
+      <a href="https://www.16personalities.com" target="_blank" rel="noopener">
+        Tes gratis di 16personalities →
+      </a>
+    </p>
+  </div>
+</section>
+
+<!-- ── INPUT SECTION ── -->
+<section class="input-section">
+  <div class="wrap">
+    <div class="input-card">
+
+      <div class="input-row">
+        <div class="input-group">
+          <label class="input-label">Tipe MBTI-mu</label>
+          <div class="mbti-field" id="mbtiField">
+            <input
+              type="text"
+              id="mbtiInput"
+              maxlength="4"
+              placeholder="Ketik atau pilih di bawah"
+              autocomplete="off"
+              spellcheck="false"
+            >
+            <span class="mbti-valid-icon" id="validIcon">✓</span>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">
+            Filter Momen
+            <span style="font-weight:400;text-transform:none;letter-spacing:0">(opsional)</span>
+          </label>
+          <select class="moment-select" id="momentSelect">
+            <option value="">— Semua momen —</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="mbti-quickgrid">
+        <div class="mbti-qg-label">Pilih cepat:</div>
+        <div class="mbti-qg-groups" id="mbtiChipGroups"></div>
+      </div>
+
+      <button class="search-btn" onclick="doSearch()">
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+        Lihat Rekomendasi Bunga
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── RESULT SECTION ── -->
+<section class="result-section" id="resultSection">
+  <div class="wrap">
+    <div class="empty-state">
+      <div class="emoji">🌸</div>
+      <h3>Rekomendasimu akan muncul di sini</h3>
+      <p>Masukkan tipe MBTI-mu di atas dan klik tombol rekomendasi</p>
+    </div>
+  </div>
+</section>
+
+<script src="../logic/mbti.js"></script>
+</body>
+</html>
